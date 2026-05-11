@@ -3,7 +3,7 @@ import { Clothing,Shoe } from "./Product";
 import { order } from "./Order";
 import { ClothingSize, ShoeSize } from "./enums";
 
-const monFirstClient = new Customer(1,"Jean","Jean@ElementInternals.com");
+const monFirstClient = new Customer(1,"Jean","Jean@gmail.com");
 
 const monTshirt = new  Clothing (100,"nike",2,10,ClothingSize.L);
 const mesBasket = new Shoe(245,"Adidas",1,110, ShoeSize.T39);
